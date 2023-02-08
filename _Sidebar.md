@@ -18,7 +18,8 @@
         <li><a href="" /> 0000월00일00 스크럼</a><li>
         <li><a href="" /> 0000월00일00 스크럼</a><li>
         <li><a href="" /> 0000월00일00 스크럼</a><li>
-        
+    </ul>
+</details>
 
 ## :star:Ground Rule
 
