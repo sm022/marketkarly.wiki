@@ -1,9 +1,6 @@
 
 ***
 ### _**team  convention**_
-
-
-
 ***
 
 
