@@ -4,21 +4,10 @@
 
 ## 🏃🏻‍♂️ Progress
 
-<details>
-    <summary>
-        💬 데일리스크럼
-    </summary>
-    <ul>
-        <li>[[0000년00월00일|https://github.com/sm022/marketkarly/wiki#%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC]]</li>
-        <li>[[0000년00월00일|https://github.com/sm022/marketkarly/wiki#%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC]]</li>
-        <li>[[0000년00월00일|https://github.com/sm022/marketkarly/wiki#%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC]]</li>
-        <li>[[0000년00월00일|https://github.com/sm022/marketkarly/wiki#%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC]]</li>
-    </ul>
-</details>
 
 <details>
     <summary>
-        💬 주간 스프린트 회의
+        💬 스프린트 회의
     </summary>
     <ul>
         <li>[[ㅇ|ㅇ]]</li>
@@ -26,13 +15,16 @@
     </ul>
 </details>
 
+
 <details>
     <summary>
-        💬 주간 스프린트 회고?????
+        💬 데일리 스크럼
     </summary>
     <ul>
-        <li>[[ㅇ|ㅇ]]</li>
-
+        <li>[[0000년00월00일|https://github.com/sm022/marketkarly/wiki#%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC]]</li>
+        <li>[[0000년00월00일|https://github.com/sm022/marketkarly/wiki#%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC]]</li>
+        <li>[[0000년00월00일|https://github.com/sm022/marketkarly/wiki#%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC]]</li>
+        <li>[[0000년00월00일|https://github.com/sm022/marketkarly/wiki#%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC]]</li>
     </ul>
 </details>
 
