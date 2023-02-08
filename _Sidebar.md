@@ -1,13 +1,13 @@
-## [Home](https://github.com/sm022/marketkarly/wiki)
+## :star:ome](https://github.com/sm022/marketkarly/wiki)
 
 ## :star:[Product BackLog](https://github.com/users/sm022/projects/4/views/1)
 
-## Database Flow
+## :star:Database Flow
 
-## 기획서
+## :star:기획서
 
-## backend API 명세서
+## :star:backend API 명세서
 
-## Progress
+## :star:Progress
 
 ## Ground Rule
