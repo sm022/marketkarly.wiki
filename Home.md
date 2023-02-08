@@ -4,7 +4,11 @@ wiki페이지에 오신걸 환영 합니다 👩🏻‍💻
 ## 최강오윤안 - 팀원소개 
 |최동현([donghyeon413](https://github.com/donghyeon413))|강지윤([eeeyooon](https://github.com/eeeyooon))|오소민([somin00](https://github.com/somin00))|윤성민([sm022](https://github.com/sm022))|안유진([Anyudbwls](https://github.com/Anyudbwls))|
 |:---:|:---:|:---:|:---:|:---:|
-|사진|사진|사진|사진|사진|
+|
+![image](https://user-images.githubusercontent.com/102843694/217582719-bf3a4276-4651-406b-b473-03b14db4d06a.png)
+|사진|
+![image](https://user-images.githubusercontent.com/102843694/217582657-3729fc84-dd47-4c54-807b-9c36bfa5c817.png)
+|사진|사진|
 
  
 ## 데일리 스크럼 
