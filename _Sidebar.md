@@ -1,14 +1,8 @@
 ## :star:[Home](https://github.com/sm022/marketkarly/wiki)
 
-## :star:[Product BackLog](https://github.com/users/sm022/projects/4/views/1)
+## 📋 [Product BackLog](https://github.com/users/sm022/projects/4/views/1)
 
-## :star:Database Flow
-
-## :star:기획서
-
-## :star:backend API 명세서
-
-## :star:Progress
+## 🏃🏻‍♂️ Progress
 
 <details>
     <summary>
@@ -42,7 +36,7 @@
     </ul>
 </details>
 
-## :star:Ground Rule
+## ✅ Ground Rule
 - [Team Rule](https://github.com/sm022/marketkarly/wiki#team-rule)
 - [Commit Convention](https://github.com/sm022/marketkarly/wiki#%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [Coding Convention](https://github.com/sm022/marketkarly/wiki#%EC%BD%94%EB%93%9C-%EC%BC%84%EB%B2%A4%EC%85%98)
