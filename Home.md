@@ -1,8 +1,8 @@
 JS 프로젝트 **MarkKarly**
 wiki페이지에 오신걸 환영 합니다 👩🏻‍💻
 
-## 팀원소개 
-|이름|이름|이름|이름|이름|
+## 최강오윤안 - 팀원소개 
+|최동현([donghyeon413](https://github.com/donghyeon413))|강지윤([eeeyooon](https://github.com/eeeyooon))|오소민([somin00](https://github.com/somin00))|윤성민([sm022](https://github.com/sm022))|안유진([Anyudbwls](https://github.com/Anyudbwls))|
 |:---:|:---:|:---:|:---:|:---:|
 |사진|사진|사진|사진|사진|
 
