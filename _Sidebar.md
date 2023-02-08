@@ -45,7 +45,7 @@
 ## :star:Ground Rule
 - Team Rule
 - GitHub Rule
-- Commit Convention
+- [[Commit Convention|https://discord.com/channels/1068333247458725949/1068333525104857199/1068417476766998538]]
 - Coding Convention
 
 
