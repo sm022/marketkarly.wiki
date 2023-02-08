@@ -14,7 +14,7 @@
         💬 daily-scrum
     </summary>
     <ul>
-        <li><a href="https://github.com/sm022/marketkarly/wiki#%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC"/> 0000월00일00 스크럼</a><li>
+        <li>[0000년00월00일](https://github.com/sm022/marketkarly/wiki#%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)<li>
         <li><a href="" /> 0000월00일00 스크럼</a><li>
         <li><a href="" /> 0000월00일00 스크럼</a><li>
         <li><a href="" /> 0000월00일00 스크럼</a><li>
