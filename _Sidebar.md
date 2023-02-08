@@ -22,7 +22,9 @@
 </details>
 
 ## :star:Ground Rule
+- Team Rule
+- GitHub Rule
+- Commit Convention
+- Coding Convention
 
-
-🙏
 
