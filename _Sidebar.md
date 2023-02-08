@@ -14,15 +14,10 @@
         💬 daily-scrum
     </summary>
     <ul>
-        <li><a href="" 0000.00.00 스크럼</a><li>
-        <li><a href="" 0000.00.00 스크럼</a><li>
-        <li><a href="" 0000.00.00 스크럼</a><li>
-        <li><a href="" 0000.00.00 스크럼</a><li>
-        <li><a href="" 0000.00.00 스크럼</a><li>
-        <li><a href="" 0000.00.00 스크럼</a><li>
-        <li><a href="" 0000.00.00 스크럼</a><li>
-        <li><a href="" 0000.00.00 스크럼</a><li>
-        <li><a href="" 0000.00.00 스크럼</a><li>
+        <li><a href="" /> 0000월00일00 스크럼</a><li>
+        <li><a href="" /> 0000월00일00 스크럼</a><li>
+        <li><a href="" /> 0000월00일00 스크럼</a><li>
+        <li><a href="" /> 0000월00일00 스크럼</a><li>
         
 
 ## :star:Ground Rule
