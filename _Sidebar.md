@@ -1,4 +1,4 @@
-## :star:ome](https://github.com/sm022/marketkarly/wiki)
+## :star:[Home](https://github.com/sm022/marketkarly/wiki)
 
 ## :star:[Product BackLog](https://github.com/users/sm022/projects/4/views/1)
 
