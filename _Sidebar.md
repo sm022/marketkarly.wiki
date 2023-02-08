@@ -43,9 +43,11 @@
 </details>
 
 ## :star:Ground Rule
-- Team Rule
-- GitHub Rule
-- [[Commit Convention|https://discord.com/channels/1068333247458725949/1068333525104857199/1068417476766998538]]
-- Coding Convention
+- [Team Rule](https://github.com/sm022/marketkarly/wiki#team-rule)
+- [Commit Convention](https://github.com/sm022/marketkarly/wiki#%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [Coding Convention](https://github.com/sm022/marketkarly/wiki#%EC%BD%94%EB%93%9C-%EC%BC%84%EB%B2%A4%EC%85%98)
+- [Branch Convention](https://github.com/sm022/marketkarly/wiki#%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [Issue Template](https://github.com/sm022/marketkarly/wiki#%EC%9D%B4%EC%8A%88-%ED%85%9C%ED%94%8C%EB%A6%BF)
+- [PR(Pull Request) Template](https://github.com/sm022/marketkarly/wiki#prpullrequest%ED%85%9C%ED%94%8C%EB%A6%BF)
 
 
