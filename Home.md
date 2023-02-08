@@ -18,20 +18,20 @@
 
 <br/>
  
-## 데일리 스크럼 
+## 회의 및 데일리 스크럼 
 1월 
 
 |일|월|화|수|목|금|토|
 |---|---|---|---|---|---|---|
-| | | | | | 27 | 28 |
-| 29 | 30 | 31 | | | | |
+| | | | | | [27](https://github.com/sm022/marketkarly/wiki/230127-1%EC%B0%A8-%ED%9A%8C%EC%9D%98) | 28 |
+| [29](https://github.com/sm022/marketkarly/wiki/230129-2%EC%B0%A8-%ED%9A%8C%EC%9D%98) | [30](https://github.com/sm022/marketkarly/wiki/230130-3%EC%B0%A8-%ED%9A%8C%EC%9D%98) | [31](https://github.com/sm022/marketkarly/wiki/230131-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC) | | | | |
 
 2월
 
 |일|월|화|수|목|금|토|
 |---|---|---|---|---|---|---|
-|  |  |  | 1 | 2 | 3 | 4 |
-| 5 | 6 | 7 | **8** | 9 | 10 | 11 |
+|  |  |  | [1](https://github.com/sm022/marketkarly/wiki/230201-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC) | [2](https://github.com/sm022/marketkarly/wiki/230202-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC) | [3](https://github.com/sm022/marketkarly/wiki/230203-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC) | 4 |
+| 5 | [6](https://github.com/sm022/marketkarly/wiki/230206-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC) | [7](https://github.com/sm022/marketkarly/wiki/230207-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | **8** | 9 | 10 | 11 |
 
 
 <br/>
