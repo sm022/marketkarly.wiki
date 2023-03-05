@@ -49,7 +49,7 @@
 - `setting` : Eslint, dependency, config 파일 등의 수정 사항
 - `docs` : README 파일 수정
 - `refactor`: 코드를 리팩토링 (함수 분리 포함)
--`modify`: 코드 변경.
+- `modify`: 코드 변경.
 
 <br/>
  
